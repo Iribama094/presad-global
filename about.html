@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="data:,">
+  <title>About Us — PRESAD GLOBAL INVESTMENTS LIMITED</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600&family=Sora:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { 900: '#050d1a', 800: '#0a1628', 700: '#0f1f38', 600: '#15284d', 500: '#1a3262' },
+            gold: { 400: '#e8d5a3', 500: '#d4af37', 600: '#c8a030', 700: '#b08d22' },
+            cream: { 50: '#fefcf7', 100: '#faf5e8', 200: '#f5edd5' }
+          },
+          fontFamily: { serif: ['Playfair Display', 'Georgia', 'serif'], sans: ['Sora', 'Helvetica', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    .header-scrolled { background: rgba(255,255,255,0.95) !important; backdrop-filter: blur(20px) !important; border-bottom: 1px solid rgba(5,13,26,0.06) !important; }
+    .header-scrolled .nav-logo-text { color: #0a1628 !important; }
+    .header-scrolled .nav-logo-sub { color: #d4af37 !important; }
+    .header-scrolled .nav-logo-box { border-color: #0a1628 !important; }
+    .header-scrolled .nav-logo-box span { color: #0a1628 !important; }
+    .header-scrolled .nav-link { color: rgba(10,22,40,0.5) !important; }
+    .header-scrolled .nav-link:hover { color: #0a1628 !important; }
+    .header-scrolled .menu-line { background: #0a1628 !important; }
+  </style>
+</head>
+<body class="bg-white text-navy-900 font-sans overflow-x-hidden">
+
+  <div class="page-overlay" id="pageOverlay">
+    <div class="overlay-logo text-center">
+      <img src="presad-logo.png" alt="PRESAD GLOBAL" class="h-16 w-auto mx-auto mb-2">
+      <p class="text-gold-500 font-serif text-xl tracking-wider">PRESAD GLOBAL</p>
+      <p class="text-white/30 text-[0.6rem] tracking-[0.25em] uppercase mt-1">Investments Limited</p>
+    </div>
+  </div>
+  <div class="noise-overlay"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Full Screen Menu -->
+  <div class="fullscreen-menu" id="fullMenu">
+    <div class="text-center">
+      <nav class="flex flex-col gap-5 md:gap-7">
+        <a href="index.html" class="menu-item font-serif text-3xl md:text-5xl lg:text-6xl text-white hover:text-gold-500 transition-colors tracking-tight" onclick="closeMenu()">Home</a>
+        <a href="about.html" class="menu-item font-serif text-3xl md:text-5xl lg:text-6xl text-gold-500 transition-colors tracking-tight" onclick="closeMenu()">About</a>
+        <a href="services.html" class="menu-item font-serif text-3xl md:text-5xl lg:text-6xl text-white hover:text-gold-500 transition-colors tracking-tight" onclick="closeMenu()">Services</a>
+        <a href="projects.html" class="menu-item font-serif text-3xl md:text-5xl lg:text-6xl text-white hover:text-gold-500 transition-colors tracking-tight" onclick="closeMenu()">Projects</a>
+        <a href="contact.html" class="menu-item font-serif text-3xl md:text-5xl lg:text-6xl text-white hover:text-gold-500 transition-colors tracking-tight" onclick="closeMenu()">Contact</a>
+      </nav>
+    </div>
+    <button onclick="closeMenu()" class="absolute top-6 right-6 md:top-8 md:right-12 text-white/60 hover:text-gold-500 transition-colors"><i data-lucide="x" class="w-7 h-7"></i></button>
+  </div>
+
+  <!-- Header -->
+  <header class="fixed top-0 left-0 w-full z-[100] transition-all duration-500 header-scrolled" id="mainHeader">
+    <div class="flex items-center justify-between px-6 md:px-14 py-4 md:py-5">
+      <a href="index.html" class="flex items-center gap-3 group" data-navigate>
+        <img src="presad-logo.png" alt="PRESAD GLOBAL" class="h-12 md:h-14 w-auto">
+        <div class="hidden md:block">
+          <p class="nav-logo-text font-serif text-sm font-semibold tracking-wider text-navy-800 transition-colors">PRESAD GLOBAL</p>
+          <p class="nav-logo-sub text-[0.5rem] tracking-[0.2em] text-gold-500 uppercase transition-colors">Investments Ltd</p>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-10">
+        <a href="about.html" class="nav-link text-navy-800/50 hover:text-navy-800 text-[0.7rem] tracking-[0.12em] uppercase transition-colors" data-navigate>About</a>
+        <a href="services.html" class="nav-link text-navy-800/50 hover:text-navy-800 text-[0.7rem] tracking-[0.12em] uppercase transition-colors" data-navigate>Services</a>
+        <a href="projects.html" class="nav-link text-navy-800/50 hover:text-navy-800 text-[0.7rem] tracking-[0.12em] uppercase transition-colors" data-navigate>Projects</a>
+        <a href="contact.html" class="nav-link text-navy-800/50 hover:text-navy-800 text-[0.7rem] tracking-[0.12em] uppercase transition-colors" data-navigate>Contact</a>
+      </nav>
+      <div class="flex items-center gap-5">
+        <a href="contact.html" class="hidden md:inline-block btn-gold text-[0.6rem] px-5 py-2.5" data-navigate>Get Started</a>
+        <button onclick="openMenu()" class="flex flex-col gap-[5px] group">
+          <span class="menu-line w-5 h-[1.5px] bg-navy-800 group-hover:bg-gold-500 transition-all"></span>
+          <span class="menu-line w-7 h-[1.5px] bg-navy-800 group-hover:bg-gold-500 transition-all"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero bg-navy-900">
+    <div class="absolute inset-0">
+      <img src="photo-2.jpeg" alt="" class="w-full h-full object-cover" style="opacity:0.3 !important">
+      <div class="absolute inset-0 bg-gradient-to-r from-navy-900/90 via-navy-900/70 to-navy-900/50"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-6 md:px-14 pb-16 md:pb-20 pt-32 md:pt-40 w-full">
+      <div class="flex items-center gap-4 mb-5">
+        <div class="w-10 h-[1px] bg-gold-500"></div>
+        <span class="text-gold-500 text-[0.6rem] tracking-[0.25em] uppercase font-medium">About Presad Global</span>
+      </div>
+      <h1 class="font-serif text-3xl md:text-5xl lg:text-6xl font-semibold text-white leading-tight">
+        A Legacy Built<br><span class="text-gold-500">On Trust</span>
+      </h1>
+      <p class="text-white/45 text-sm max-w-lg mt-5 leading-relaxed font-light">Discover the story, values, and vision behind one of Nigeria's most trusted construction and engineering firms.</p>
+    </div>
+  </section>
+
+  <!-- Story Section -->
+  <section class="bg-white py-20 md:py-28">
+    <div class="max-w-7xl mx-auto px-6 md:px-14">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 md:gap-20 items-center">
+        <div class="reveal-left">
+          <div class="relative">
+            <video src="video-1.mp4" autoplay muted loop playsinline class="w-full h-80 md:h-[480px] object-cover shadow-xl"></video>
+            <div class="absolute -bottom-4 -left-4 w-24 h-24 border-2 border-gold-500/20"></div>
+            <div class="absolute -top-4 -right-4 w-16 h-16 bg-gold-500/5"></div>
+          </div>
+        </div>
+        <div class="reveal-right" style="transition-delay: 0.15s">
+          <div class="flex items-center gap-4 mb-5">
+            <div class="gold-line h-[1px]"></div>
+            <span class="text-gold-500 text-[0.6rem] tracking-[0.25em] uppercase font-medium">Our Story</span>
+          </div>
+          <h2 class="font-serif text-2xl md:text-3xl font-semibold leading-tight mb-6">Transforming Visions Into <span class="text-gold-500">Landmarks</span></h2>
+          <p class="text-gray-500 leading-relaxed text-sm mb-4">PRESAD GLOBAL INVESTMENTS LIMITED was established in 2024 with a clear objective: to provide professional construction and engineering services that meet modern industry standards while maintaining strong client relationships through transparency, quality workmanship, and timely project delivery.</p>
+          <p class="text-gray-400 leading-relaxed text-sm mb-6">A dynamic and growing construction company, we are committed to delivering durable, cost-effective, high-quality construction solutions across residential, commercial, and infrastructural projects in Lagos and beyond.</p>
+          <p class="text-gray-400 leading-relaxed text-sm">At PRESAD GLOBAL, we continuously strive to exceed client expectations and contribute positively to infrastructure development. Our mission is to provide quality construction and engineering solutions through high professionalism, innovation, safety compliance, and customer-focused service delivery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values Section -->
+  <section class="bg-cream-50 py-20 md:py-28">
+    <div class="max-w-7xl mx-auto px-6 md:px-14">
+      <div class="text-center mb-14 reveal">
+        <div class="flex items-center justify-center gap-4 mb-5">
+          <div class="gold-line h-[1px]"></div>
+          <span class="text-gold-500 text-[0.6rem] tracking-[0.25em] uppercase font-medium">Our Values</span>
+          <div class="gold-line h-[1px]"></div>
+        </div>
+        <h2 class="font-serif text-2xl md:text-3xl font-semibold">The Pillars We <span class="text-gold-500">Stand On</span></h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white border border-gray-100 p-7 group hover:border-gold-500/20 hover:shadow-lg transition-all duration-500 reveal" style="transition-delay: 0s">
+          <div class="w-12 h-12 bg-navy-800/5 flex items-center justify-center mb-5 group-hover:bg-gold-500/10 transition-all"><i data-lucide="handshake" class="w-5 h-5 text-navy-800 group-hover:text-gold-500 transition-colors"></i></div>
+          <h3 class="font-serif text-lg font-semibold mb-2">Integrity</h3>
+          <p class="text-gray-400 text-xs leading-relaxed">Transparent, honest, and ethical in all our dealings and project execution.</p>
+        </div>
+        <div class="bg-white border border-gray-100 p-7 group hover:border-gold-500/20 hover:shadow-lg transition-all duration-500 reveal" style="transition-delay: 0.1s">
+          <div class="w-12 h-12 bg-navy-800/5 flex items-center justify-center mb-5 group-hover:bg-gold-500/10 transition-all"><i data-lucide="briefcase" class="w-5 h-5 text-navy-800 group-hover:text-gold-500 transition-colors"></i></div>
+          <h3 class="font-serif text-lg font-semibold mb-2">Professionalism</h3>
+          <p class="text-gray-400 text-xs leading-relaxed">Delivering every project with technical skill, discipline, and high standards of conduct.</p>
+        </div>
+        <div class="bg-white border border-gray-100 p-7 group hover:border-gold-500/20 hover:shadow-lg transition-all duration-500 reveal" style="transition-delay: 0.2s">
+          <div class="w-12 h-12 bg-navy-800/5 flex items-center justify-center mb-5 group-hover:bg-gold-500/10 transition-all"><i data-lucide="award" class="w-5 h-5 text-navy-800 group-hover:text-gold-500 transition-colors"></i></div>
+          <h3 class="font-serif text-lg font-semibold mb-2">Quality Service</h3>
+          <p class="text-gray-400 text-xs leading-relaxed">Uncompromising quality in materials, workmanship, and client service from start to finish.</p>
+        </div>
+        <div class="bg-white border border-gray-100 p-7 group hover:border-gold-500/20 hover:shadow-lg transition-all duration-500 reveal" style="transition-delay: 0.3s">
+          <div class="w-12 h-12 bg-navy-800/5 flex items-center justify-center mb-5 group-hover:bg-gold-500/10 transition-all"><i data-lucide="lightbulb" class="w-5 h-5 text-navy-800 group-hover:text-gold-500 transition-colors"></i></div>
+          <h3 class="font-serif text-lg font-semibold mb-2">Innovation</h3>
+          <p class="text-gray-400 text-xs leading-relaxed">Embracing modern techniques and creative solutions to deliver future-ready structures.</p>
+        </div>
+        <div class="bg-white border border-gray-100 p-7 group hover:border-gold-500/20 hover:shadow-lg transition-all duration-500 reveal" style="transition-delay: 0.4s">
+          <div class="w-12 h-12 bg-navy-800/5 flex items-center justify-center mb-5 group-hover:bg-gold-500/10 transition-all"><i data-lucide="shield-check" class="w-5 h-5 text-navy-800 group-hover:text-gold-500 transition-colors"></i></div>
+          <h3 class="font-serif text-lg font-semibold mb-2">Accountability</h3>
+          <p class="text-gray-400 text-xs leading-relaxed">We take full ownership of every project outcome and stand by our commitments.</p>
+        </div>
+        <div class="bg-white border border-gray-100 p-7 group hover:border-gold-500/20 hover:shadow-lg transition-all duration-500 reveal" style="transition-delay: 0.5s">
+          <div class="w-12 h-12 bg-navy-800/5 flex items-center justify-center mb-5 group-hover:bg-gold-500/10 transition-all"><i data-lucide="users" class="w-5 h-5 text-navy-800 group-hover:text-gold-500 transition-colors"></i></div>
+          <h3 class="font-serif text-lg font-semibold mb-2">Teamwork</h3>
+          <p class="text-gray-400 text-xs leading-relaxed">Collaborative spirit across our team and with clients to achieve outstanding results.</p>
+        </div>
+        <div class="bg-white border border-gray-100 p-7 group hover:border-gold-500/20 hover:shadow-lg transition-all duration-500 reveal" style="transition-delay: 0.6s">
+          <div class="w-12 h-12 bg-navy-800/5 flex items-center justify-center mb-5 group-hover:bg-gold-500/10 transition-all"><i data-lucide="hard-hat" class="w-5 h-5 text-navy-800 group-hover:text-gold-500 transition-colors"></i></div>
+          <h3 class="font-serif text-lg font-semibold mb-2">Safety Compliance</h3>
+          <p class="text-gray-400 text-xs leading-relaxed">Strict HSE protocols on every site: PPE, hazard assessment, and regulatory compliance.</p>
+        </div>
+        <div class="bg-white border border-gray-100 p-7 group hover:border-gold-500/20 hover:shadow-lg transition-all duration-500 reveal" style="transition-delay: 0.7s">
+          <div class="w-12 h-12 bg-navy-800/5 flex items-center justify-center mb-5 group-hover:bg-gold-500/10 transition-all"><i data-lucide="heart-handshake" class="w-5 h-5 text-navy-800 group-hover:text-gold-500 transition-colors"></i></div>
+          <h3 class="font-serif text-lg font-semibold mb-2">Customer Satisfaction</h3>
+          <p class="text-gray-400 text-xs leading-relaxed">Client needs are at the heart of every decision, ensuring satisfaction on every engagement.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote Section -->
+  <section class="bg-navy-900 py-20 md:py-28">
+    <div class="max-w-4xl mx-auto px-6 md:px-14 text-center reveal">
+      <div class="w-12 h-[1px] bg-gold-500/30 mx-auto mb-8"></div>
+      <p class="font-serif text-lg md:text-xl lg:text-2xl text-white/85 italic leading-relaxed mb-8">
+        "At PRESAD GLOBAL INVESTMENTS LIMITED, we are committed to building strong structures and lasting relationships through professionalism, integrity, excellence, and dependable service delivery."
+      </p>
+      <div class="flex items-center justify-center gap-3">
+        <div class="w-10 h-10 bg-gold-500/10 flex items-center justify-center"><span class="font-serif text-gold-500 font-bold text-sm">MD</span></div>
+        <div class="text-left">
+          <p class="text-white text-sm font-medium">The Managing Director</p>
+          <p class="text-white/35 text-xs">PRESAD Global Investments Limited</p>
+        </div>
+      </div>
+      <div class="w-12 h-[1px] bg-gold-500/30 mx-auto mt-8"></div>
+    </div>
+  </section>
+
+  <!-- Stats on About -->
+  <section class="bg-white py-16 md:py-20">
+    <div class="max-w-7xl mx-auto px-6 md:px-14">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div class="text-center reveal" style="transition-delay: 0s">
+          <p class="font-serif text-3xl md:text-4xl font-bold text-navy-800 counter" data-target="25">0</p>
+          <p class="text-gray-400 text-xs tracking-[0.12em] uppercase mt-2">Projects Delivered</p>
+        </div>
+        <div class="text-center reveal" style="transition-delay: 0.1s">
+          <p class="font-serif text-3xl md:text-4xl font-bold text-navy-800">Est.</p>
+          <p class="text-gray-400 text-xs tracking-[0.12em] uppercase mt-2">Founded 2024</p>
+        </div>
+        <div class="text-center reveal" style="transition-delay: 0.2s">
+          <p class="font-serif text-3xl md:text-4xl font-bold text-navy-800 counter" data-target="4">0</p>
+          <p class="text-gray-400 text-xs tracking-[0.12em] uppercase mt-2">Service Specializations</p>
+        </div>
+        <div class="text-center reveal" style="transition-delay: 0.3s">
+          <p class="font-serif text-3xl md:text-4xl font-bold text-gold-500 counter" data-target="6">0</p>
+          <p class="text-gray-400 text-xs tracking-[0.12em] uppercase mt-2">Client Sectors Served</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="bg-cream-50 py-16 md:py-20">
+    <div class="max-w-3xl mx-auto px-6 md:px-14 text-center reveal">
+      <h2 class="font-serif text-xl md:text-2xl font-semibold mb-4">Want to Work With Us?</h2>
+      <p class="text-gray-400 text-sm mb-6">Let's build something extraordinary together.</p>
+      <a href="contact.html" class="btn-gold" data-navigate>Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navy-900 border-t border-white/5 pt-14 pb-6">
+    <div class="max-w-7xl mx-auto px-6 md:px-14">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 mb-14">
+        <div class="md:col-span-5">
+          <div class="flex items-center gap-3 mb-5">
+            <img src="presad-logo.png" alt="PRESAD GLOBAL" class="h-14 w-auto">
+            <div><p class="font-serif text-base font-semibold tracking-wider text-white">PRESAD GLOBAL</p><p class="text-[0.5rem] tracking-[0.2em] text-gold-500/60 uppercase">Investments Limited</p></div>
+          </div>
+          <p class="text-white/35 text-sm leading-relaxed max-w-sm mb-5">Delivering quality construction solutions with excellence and integrity since 2024. Registered with CAC · RC 7923523.</p>
+        </div>
+        <div class="md:col-span-2">
+          <h4 class="text-[0.6rem] tracking-[0.2em] uppercase text-gold-500 font-medium mb-5">Company</h4>
+          <ul class="space-y-2.5">
+            <li><a href="about.html" class="text-white/35 text-sm hover:text-white transition-colors" data-navigate>About Us</a></li>
+            <li><a href="services.html" class="text-white/35 text-sm hover:text-white transition-colors" data-navigate>Services</a></li>
+            <li><a href="projects.html" class="text-white/35 text-sm hover:text-white transition-colors" data-navigate>Projects</a></li>
+            <li><a href="contact.html" class="text-white/35 text-sm hover:text-white transition-colors" data-navigate>Contact</a></li>
+          </ul>
+        </div>
+        <div class="md:col-span-3">
+          <h4 class="text-[0.6rem] tracking-[0.2em] uppercase text-gold-500 font-medium mb-5">Services</h4>
+          <ul class="space-y-2.5">
+            <li><a href="services.html" class="text-white/35 text-sm hover:text-white transition-colors" data-navigate>Building Construction</a></li>
+            <li><a href="services.html" class="text-white/35 text-sm hover:text-white transition-colors" data-navigate>Civil Engineering</a></li>
+            <li><a href="services.html" class="text-white/35 text-sm hover:text-white transition-colors" data-navigate>Project Management</a></li>
+            <li><a href="services.html" class="text-white/35 text-sm hover:text-white transition-colors" data-navigate>Engineering Consultancy</a></li>
+          </ul>
+        </div>
+        <div class="md:col-span-2">
+          <h4 class="text-[0.6rem] tracking-[0.2em] uppercase text-gold-500 font-medium mb-5">Reach Us</h4>
+          <ul class="space-y-2.5">
+            <li class="text-white/35 text-sm">Awoyaya Ibeju Lekki, Lagos</li>
+            <li class="text-white/35 text-sm">+234 9022954713</li>
+            <li><a href="mailto:presadlimited@gmail.com" class="text-white/35 text-sm hover:text-gold-500 transition-colors">presadlimited@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-white/5 pt-6 flex flex-col md:flex-row items-center justify-between gap-3">
+        <p class="text-white/15 text-xs tracking-wider">© 2025 PRESAD GLOBAL INVESTMENTS LIMITED. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="script.js"></script>
+</body>
+</html>

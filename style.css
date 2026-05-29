@@ -369,6 +369,8 @@ img.loaded { opacity: 1; }
 @media (max-width: 768px) {
   .cursor-dot, .cursor-ring { display: none; }
   .stat-divider::after { display: none; }
+  .project-card .view-btn { opacity: 1; transform: translateY(0); }
+  .project-card .card-content { transform: translateY(0); }
 }
 
 /* === PROJECT FILTER TABS === */
